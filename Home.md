@@ -1,3 +1,3 @@
-A selenium based python project to download all of your pictures from Facebook (including the ones not downloaded using Facebooks own "Download your data" functionality).
+A simple selenium based python project to download all of your pictures from Facebook (including the ones not downloaded using Facebooks own "Download your data" functionality).
 
 https://twitter.com/ZachStagers
