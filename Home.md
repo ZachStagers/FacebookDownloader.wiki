@@ -1,5 +1,7 @@
 A simple selenium based python project to download all of the pictures from "Photos of You" Facebook section (i.e. the photos which are not downloaded using Facebooks own "Download your data" tool).
 
+A 2 second pause is used between photo download photo navigation to ensure the browser has moved on to the next page. I tested with a reduced value and this occasionally resulted in duplicates. Therefore this takes roughly 2 seconds to run per photo to download, which increases linearly - 10 photos, 20 seconds.
+
 Parameters:
 
 * **facebookUsername**: Your Facebook username.
