@@ -2,6 +2,8 @@ A simple selenium based python project to download all of the pictures from "Pho
 
 A 2 second pause is used between photo download photo navigation to ensure the browser has moved on to the next page. I tested with a reduced value and this occasionally resulted in duplicates. Therefore this takes roughly 2 seconds to run per photo to download, which increases linearly - 10 photos, 20 seconds.
 
+Short recording of it in action here: https://twitter.com/ZachStagers/status/1292865904536104967
+
 Parameters:
 
 * **facebookUsername**: Your Facebook username.
